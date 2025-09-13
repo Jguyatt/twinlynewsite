@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { motion, useAnimation, useInView } from 'framer-motion';
 import SalesPopup from '../../components/SalesPopup';
 import Footer from '@/components/Footer';
+import TopNav from '@/components/TopNav';
 
 type Billing = 'monthly' | 'yearly';
 
@@ -132,6 +133,7 @@ export default function PricingPage() {
 
   return (
     <main className="pricing-page min-h-screen bg-black text-white">
+      <TopNav active="pricing" ctaLabel="Get Started" ctaHref="#get-started" />
       {/* Nav (no Help Center / no Sign in) */}
       <nav
         aria-label="Primary"
